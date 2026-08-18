@@ -1,0 +1,8 @@
+{
+  "name": "Store Sales Forecast & DOW Planning Portal",
+  "description": "Interactive retail planning portal with store selector, total sales auto-redistribution, COO-customizable day-of-week weight profiles, Unity Catalog forecast replay, session management, and multi-sheet Excel export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
